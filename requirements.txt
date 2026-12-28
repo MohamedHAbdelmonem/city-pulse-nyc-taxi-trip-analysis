@@ -6,3 +6,5 @@ pyarrow
 scikit-learn
 scipy
 seaborn
+plotly
+streamlit>=1.35
